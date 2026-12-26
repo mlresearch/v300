@@ -11,7 +11,7 @@ abstract: " Quasar-convex functions form a broad nonconvex class with applicatio
   and Koolen, (2024). In this work, we solve this question by designing an inexact
   accelerated proximal point algorithm that we implement using a first-order method
   achieving the aforementioned rate and, as a consequence, we improve the complexity
-  of the accelerated geodesically Riemannian optimization solution in Mart{í}nez-Rubio
+  of the accelerated geodesically Riemannian optimization solution in Martínez-Rubio
   (2022). We also analyze projected gradient descent and Frank-Wolfe algorithms in
   this constrained quasar-convex setting. To the best of our knowledge, our work provides
   the first analyses of first-order methods for quasar-convex smooth functions with
